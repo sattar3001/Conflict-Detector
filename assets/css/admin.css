@@ -1,0 +1,21 @@
+#pcd-scan-btn {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#pcd-scan-results table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#pcd-scan-results th,
+#pcd-scan-results td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#pcd-scan-results tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
